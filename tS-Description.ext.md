@@ -3,12 +3,12 @@
     #include "dzn_commonFunctions\ui\copyPasteDialog.hpp"
     #include "dzn_commonFunctions\ui\dynamicDialog.hpp"
 
-class Header
-{
-	gameType = Coop;
-	minPlayers = 1;
-	maxPlayers = 19;
-};
+    class Header
+    {
+    	gameType = Coop;
+    	minPlayers = 1;
+    	maxPlayers = 19;
+    };
 
 enableDebugConsole = 1;
 disabledAI = 1;
