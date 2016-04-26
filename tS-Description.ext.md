@@ -14,14 +14,14 @@
     disabledAI = 1;
     respawnDelay = 9999999; 
 
-    onLoadName = "CO19 Der Reede";
+    onLoadName = "CO19 Mission_Name";
     author = "Tactical Shift";
 
-    onLoadMission = "Спасение рядового журналиста";
-    overviewText = "Спасение рядового журналиста";
+    onLoadMission = "Краткое_описание";
+    overviewText = "Краткое_описание";
 
-    loadScreen = "der_reede.jpg";
-    overviewPicture = "der_reede.jpg";
+    loadScreen = "pic.jpg";
+    overviewPicture = "pic.jpg";
 
     class Params
     {	
@@ -46,19 +46,13 @@
     	class Win
     	{
     		title = "Задание выполнено";
-    		subtitle = "Тушканы ликуют!";
-    		description = "Журналист спасен, статья увидит свет в ближайшее время.";
-    	};
-    	class KilledLose
-    	{
-    		title = "Восхитительный провал";
-    		subtitle = "Журналист погиб";
-    		description = "Журналист погиб при невыясненых обстоятельствах, национальное общество проблем тушканчиков горюет.";
-    	};			
+    		subtitle = "Успех!";
+    		description = "Задача выполнена";
+    	};    				
     	class Lose
     	{
     		title = "Задание провалено";
-    		subtitle = "Все погибли";
-    		description = "Восхитетльно погибли, не достигнув поставленных задач.";
+    		subtitle = "Провал!";
+    		description = "Задача не была выполнена";
     	};
     };`
