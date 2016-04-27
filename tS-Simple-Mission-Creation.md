@@ -23,7 +23,7 @@
 <br /><tt>7. Role Description/Описание = Automatic Rifleman | Rank/Звание = Private/Рядовой</tt>
 <br /><tt>8. Role Description/Описание = Grenadier | Rank/Звание = Private/Рядовой</tt>
 <br /><tt>9. Role Description/Описание = Rifleman | Rank/Звание = Private/Рядовой</tt>
-Для роли лидера взвода:
+<br />Для роли лидера взвода:
 <br /><tt>Role Description/Описание = Platoon Leader | Rank/Звание = Lieutenant/Лейтенант</tt>
 
 <br />
