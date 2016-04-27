@@ -14,7 +14,7 @@
 - В настройках группы укажите позывной группы, если это необходимо (на слотинге эти значения не применятся, однако после старта игры отрядам присвоится указанный позывной). Установите <tt>Behavior / Поведение = Safe / Безопасно</tt>, отметьте чекбокс <tt>Playable / Играет</tt>
 
 - Редактируем каждого юнита в отряде (в порядке присоединения юнитов к группе): 
-<br /><tt>1. Role Description/Описание = 1'1 Squad Leader | Rank/Звание = Sergeant/Сержант</tt>
+<br /><tt>1. Role Description/Описание = 1'1 Squad Leader или 1'2 Squad Leader | Rank/Звание = Sergeant/Сержант</tt>
 <br /><tt>2. Role Description/Описание = RED - FTL | Rank/Звание = Corporal/Капрал</tt>
 <br /><tt>3. Role Description/Описание = Automatic Rifleman | Rank/Звание = Private/Рядовой</tt>
 <br /><tt>4. Role Description/Описание = Grenadier | Rank/Звание = Private/Рядовой</tt>
@@ -23,7 +23,8 @@
 <br /><tt>7. Role Description/Описание = Automatic Rifleman | Rank/Звание = Private/Рядовой</tt>
 <br /><tt>8. Role Description/Описание = Grenadier | Rank/Звание = Private/Рядовой</tt>
 <br /><tt>9. Role Description/Описание = Rifleman | Rank/Звание = Private/Рядовой</tt>
-
+Для роли лидера взвода:
+<br /><tt>Role Description/Описание = Platoon Leader | Rank/Звание = Lieutenant/Лейтенант</tt>
 
 <br />
 <b>2.2 </b>
