@@ -64,35 +64,10 @@
 - На базе игроков создаем триггер с названием <tt>baseTrg</tt>. Зона этого триггера будет представлять границу базы.
 - В папке с миссией создаем файл <tt>initServer.sqf</tt> и внутри него помещаем следующий код:
 
-      [] spawn {
-      	BaseLoc = [baseTrg, false] call dzn_fnc_convertTriggerToLocation;
+     [] spawn {
+      		BaseLoc = [baseTrg, false] call dzn_fnc_convertTriggerToLocation;
       	
-      	[] spawn {
-      		waitUntil { sleep 5; alive press && (getPos press in BaseLoc) };
-      		MissionFinished = "Win";	
-      		publicVariable "MissionFinished";
-      	};
-      	
-      	[] spawn {
-      		dzn_fnc_checkAllPlayersReturned = {
-      			private _result = true;
-      			{
-            				if !((getPosATL _x) in BaseLoc) exitWith { _result = false; };
-      			} forEach (call BIS_fnc_listPlayers);
-      			
-      			_result
-      		};
-		waitUntil { sleep 5; !alive press && (call dzn_fnc_checkAllPlayersReturned) };
-		MissionFinished = "KilledLose";
-		publicVariable "MissionFinished";
-      	};
-	
-      	[] spawn {
-      		waitUntil { sleep 20; {alive _x} count (call BIS_fnc_listPlayers) == 0 };
-            		MissionFinished = "Lose";
-      		publicVariable "MissionFinished";		
-      	};
-            };
+     };
 
 ##### 5: Логика миссии
 
