@@ -46,8 +46,7 @@
 <br /><tt>[false] execVM "dzn_gear\dzn_gear_init.sqf";</tt>
 <br /><tt>[] execVM "dzn_dynai\dzn_dynai_init.sqf";</tt>
 <br /><tt>// TS Framework</tt>
-<br /><tt>[] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";</tt>
-<br /><tt>[] execVM "dzn_brv\dzn_brv_init.sqf";</tt>
+<br /><tt>[] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";<br /> [] execVM "dzn_brv\dzn_brv_init.sqf";</tt>
 
 
 ##### 4: Создание условий завершения миссии 
