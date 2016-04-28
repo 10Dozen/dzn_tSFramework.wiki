@@ -48,7 +48,7 @@
 <br /><tt>// TS Framework</tt>
 <br /><tt>[] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";
 
-           [] execVM "dzn_brv\dzn_brv_init.sqf";</tt>
+    [] execVM "dzn_brv\dzn_brv_init.sqf";</tt>
 
 
 ##### 4: Создание условий завершения миссии 
