@@ -39,14 +39,16 @@
 Скачать: https://github.com/10Dozen/dzn_dynai, https://github.com/10Dozen/dzn_tSFramework, https://github.com/10Dozen/tS_AARViewer
 <br />Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое dzn_tSFramework, но НЕ заменяйте никакие файлы. Содержимое повторяющихся файлов следует дополнить!
 <br />Итого в файле <tt>init.sqf</tt> должно быть следующее:
-<br /><tt>enableSaving [false,false];
+<br /><tt>enableSaving [false,false];</tt>
+<tt>// [@IsEditModeOn?, @Delay] execVM "dzn_gear\dzn_gear_init.sqf";</tt>
+<tt>// 0 @IsEditModeOn?: true or false - Edit mode activation,</tt>
+<tt>// 1 @Delay: NUMBER - script call delay (where 0 - is mission start). If not passed - runs without delay (before mission start);</tt>
+<tt>[false] execVM "dzn_gear\dzn_gear_init.sqf";</tt>
+<tt>[] execVM "dzn_dynai\dzn_dynai_init.sqf";</tt>
+<tt>// TS Framework</tt>
+<tt>[] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";</tt>
+<tt>[] execVM "dzn_brv\dzn_brv_init.sqf";</tt>
 
-[false] execVM "dzn_gear\dzn_gear_init.sqf";
-[] execVM "dzn_dynai\dzn_dynai_init.sqf";
-// TS Framework
-[] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";
-[] execVM "dzn_brv\dzn_brv_init.sqf";
-</tt>
 
 ##### 4: Создание условий завершения миссии 
 
