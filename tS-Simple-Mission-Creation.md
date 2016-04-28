@@ -63,9 +63,9 @@
 <br />Настраиваем концовки:
 - На базе игроков создаем триггер с названием <tt>baseTrg</tt>. Зона этого триггера будет представлять границу базы.
 - В папке с миссией создаем файл <tt>initServer.sqf</tt> и внутри него помещаем следующий код:
-<tt>[] spawn {
-		  BaseLoc = [baseTrg, false] call dzn_fnc_convertTriggerToLocation;      	
-	  };</tt>
+<br />``````[] spawn {``````
+<br />``````	BaseLoc = [baseTrg, false] call dzn_fnc_convertTriggerToLocation;``````
+<br /> ``````};``````
 
 ##### 5: Логика миссии
 
