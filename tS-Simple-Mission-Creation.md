@@ -40,7 +40,8 @@
 <br />Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое dzn_tSFramework, но НЕ заменяйте никакие файлы. Содержимое повторяющихся файлов следует дополнить!
 <br />Итого в файле <tt>init.sqf</tt> должно быть следующее:
 <br />    
-    enableSaving [false,false];
+
+      enableSaving [false,false];
     // [@IsEditModeOn?, @Delay] execVM "dzn_gear\dzn_gear_init.sqf";
     // 0 @IsEditModeOn?: true or false - Edit mode activation,
     // 1 @Delay: NUMBER - script call delay (where 0 - is mission start). If not passed - runs without delay (before mission start);
