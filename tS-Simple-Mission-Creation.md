@@ -56,11 +56,42 @@
 ##### 4: Создание условий завершения миссии 
 Каждая миссия должна чем-то оканчиваться. Как минимум должен быть один позитивый и один негативный конец.
 <br />В нашей миссии с заложником у нас есть три варианта:
-1. Заложник спасен
-2. Заложник убит
-3. Все игроки убиты
+<br />1. Заложник спасен (формально: заложник жив, заложник находится на базе, все игроки вернулись на базу)
+<br />2. Заложник убит (формально: заложник мертв, все игроки вернулись на базу)
+<br />3. Все игроки убиты (формально: все игроки убиты)
 
-<br />
+<br /><br />Настраиваем концовки:
+- На базе игроков создаем триггер с названием <tt>baseTrg</tt>. Зона этого триггера будет представлять границу базы.
+- В папке с миссией создаем файл <tt>initServer.sqf</tt> и внутри него помещаем следующий код:
+      [] spawn {
+	BaseLoc = [baseTrg, false] call dzn_fnc_convertTriggerToLocation;
+	
+	[] spawn {
+		waitUntil { sleep 5; alive press && (getPos press in BaseLoc) };
+		MissionFinished = "Win";	
+		publicVariable "MissionFinished";
+	};
+	
+	[] spawn {
+		dzn_fnc_checkAllPlayersReturned = {
+			private _result = true;
+			{
+				if !((getPosATL _x) in BaseLoc) exitWith { _result = false; };
+			} forEach (call BIS_fnc_listPlayers);
+			
+			_result
+		};
+		waitUntil { sleep 5; !alive press && (call dzn_fnc_checkAllPlayersReturned) };
+		MissionFinished = "KilledLose";
+		publicVariable "MissionFinished";
+	};
+	
+	[] spawn {
+		waitUntil { sleep 20; {alive _x} count (call BIS_fnc_listPlayers) == 0 };
+		MissionFinished = "Lose";
+		publicVariable "MissionFinished";		
+	};
+      };
 
 ##### 5: Логика миссии
 
