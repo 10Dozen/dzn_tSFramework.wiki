@@ -6,17 +6,18 @@
 - В настройках группы укажите позывной группы, если это необходимо (на слотинге эти значения не применятся, однако после старта игры отрядам присвоится указанный позывной). Установите <tt>Behavior / Поведение = Safe / Безопасно</tt>, отметьте чекбокс <tt>Playable / Играет</tt>
 
 - Редактируем каждого юнита в отряде (в порядке присоединения юнитов к группе): 
-<br /><tt>1'1 Squad Leader</tt> или <tt>1'2 Squad Leader</tt>, Rank/Звание = Sergeant/Сержант
-<br /><tt>RED - FTL</tt>, Rank/Звание = Corporal/Капрал
-<br /><tt>Automatic Rifleman</tt>, Rank/Звание = Private/Рядовой 
-<br /><tt>Grenadier</tt>, Rank/Звание = Private/Рядовой 
-<br /><tt>Rifleman</tt>, Rank/Звание = Private/Рядовой 
-<br /><tt>BLUE - FTL</tt>, Rank/Звание = Corporal/Капрал
-<br /><tt>Automatic Rifleman</tt>, Rank/Звание = Private/Рядовой
-<br /><tt>Grenadier</tt>, Rank/Звание = Private/Рядовой
-<br /><tt>Rifleman</tt>, Rank/Звание = Private/Рядовой
+
+<br /><tt>1'1 Squad Leader</tt> или <tt>1'2 Squad Leader</tt> <tt>(Sergeant/Сержант)</tt>
+<br /><tt>RED - FTL</tt> <tt>(Corporal/Капрал)</tt>
+<br /><tt>Automatic Rifleman</tt>
+<br /><tt>Grenadier</tt>
+<br /><tt>Rifleman</tt>
+<br /><tt>BLUE - FTL</tt> <tt>(Corporal/Капрал)</tt>
+<br /><tt>Automatic Rifleman</tt>
+<br /><tt>Grenadier</tt>
+<br /><tt>Rifleman</tt>
 <br />Для роли лидера взвода:
-<br /><tt>Platoon Leader</tt>, Rank/Звание = Lieutenant/Лейтенант
+<br /><tt>Platoon Leader</tt> <tt>(Lieutenant/Лейтенант)</tt>
 
 <b>Транспорт</b>
 - Установите достаточое количество машин (или другой техники) если они могут понадобится игрокам для достижения зоны операции. Обязательно ставьте технику сразу БЕЗ экипажа.
