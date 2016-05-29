@@ -3,6 +3,7 @@
 - [Установка dzn_dynai, dzn_brv, dzn_tSF](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-dzn_dynai-dzn_brv-dzn_tsf)
 - [Настройка dzn_tSFramework](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-dzn_tsframework)
 	- [Брифинг (Briefing)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%91%D1%80%D0%B8%D1%84%D0%B8%D0%BD%D0%B3-briefing)
+	- [Пункт оказания медицинской помощи (CCP)]
 - [Дополнительные параметры миссии](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8)
 	- [Время суток](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D0%92%D1%80%D0%B5%D0%BC%D1%8F-%D1%81%D1%83%D1%82%D0%BE%D0%BA)
 
@@ -54,7 +55,16 @@
 ##### Брифинг (Briefing)
 Откройте файл <tt>tSF_Briefing_Helper.html</tt> в любом браузере и заполните все поля информацией о миссии. Используйте переключатель 'EN'/'RU' в меню для смены языка названий разделов брифинга.
 <br />Нажмите 'Get file', чтобы экспортировать брифинг в виде файла <tt>tSF_briefing.sqf</tt>. 
-<bt />Переместите файл в папку \dzn_tSFramework\Modules\Briefing (с заменой уже существующего)
+<br />Переместите файл в папку \dzn_tSFramework\Modules\Briefing (с заменой уже существующего)
+
+##### Пункт оказания медицинской помощи (CCP)
+Добавьте в миссию объект <tt>Игровая логика/Game Logic</tt> с названием <tt>tsf_CCP</tt>. Создайте достаточное количество триггеров, представляющих области, где может быть безопасно размещен пункт оказания помощи раненым. Синхронизируйте созданные тригерры с объектом <tt>tsf_CCP</tt>.
+<br />Откройте файл <tt>Settings.sqf</tt> и настройте модуль:
+<br /><tt>dzn_tsf_CCP_HealTime</tt> - (число) время в секундах , которое необходимо провести на CCP для излечения;
+<br /><tt>dzn_tsf_CCP_Radius</tt> - (число) радиус в котором нужно находится, чтобы получить лечение;
+<br /><tt>dzn_tsf_CCP_PreventPlayerDeath</tt> - true - предотвращает смерть игрока при нахождении в радиусе CCP;
+<br /><tt>dzn_tsf_CCP_DefaultComposition</tt> - (строка) название композиции (набора объектов), см. в файле <tt>DefaultCompositions</tt>;
+<br />Раздел <tt>// Texts</tt> - текст отображаемый при нахождении в CCP
 
 ##### Создание условий завершения миссии 
 Каждая миссия должна чем-то оканчиваться. Как минимум должен быть один позитивый и один негативный конец.
