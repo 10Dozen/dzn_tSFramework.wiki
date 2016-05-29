@@ -57,4 +57,6 @@
         };
     };
 Где <tt>class par_daytime</tt> - имя параметра, который следует указывать в вызове функции <tt>BIS_fnc_getParamValue</tt>, которая возвращает выбранное значение <tt>values[]</tt> (в нашем случае - 0 или 1):
+<br />    
+
     "par_daytime" call BIS_fnc_getParamValue
