@@ -44,6 +44,8 @@
 
 ##### Дополнительные параметры миссии
 Добавьте новый параметр в файл description.ext в секцию Params:
+<br />    
+
     class Params
     {   
         class par_daytime
@@ -56,4 +58,3 @@
     };
 Где <tt>class par_daytime</tt> - имя параметра, который следует указывать в вызове функции <tt>BIS_fnc_getParamValue</tt>, которая возвращает выбранное значение <tt>values[]</tt> (в нашем случае - 0 или 1):
     "par_daytime" call BIS_fnc_getParamValue
-
