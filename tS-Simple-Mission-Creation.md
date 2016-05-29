@@ -4,8 +4,8 @@
 - [Настройка dzn_tSFramework](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-dzn_tsframework)
 	- [Брифинг (Briefing)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%91%D1%80%D0%B8%D1%84%D0%B8%D0%BD%D0%B3-briefing)
 	- [Пункт оказания медицинской помощи (CCP)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9F%D1%83%D0%BD%D0%BA%D1%82-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-ccp)
-	- [Интро-текст (IntroText)]()
-	- [Условия миссии (MissionCondition)]()
+	- [Интро-текст (IntroText)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%98%D0%BD%D1%82%D1%80%D0%BE-%D1%82%D0%B5%D0%BA%D1%81%D1%82-introtext)
+	- [Условия миссии (MissionConditions)]()
 	- [Настройки по-умолчанию (MissionDefaults)]()
 	- [Заметки tS (tSNotes)]()
 	- [Внутриигровые настройки (tSNotesSettings)]()
@@ -78,7 +78,7 @@
 <br /><tt>tsf_intro_lineText3</tt> - название операции (например, "Операция ""Восход""")
 
 
-##### Условия миссии (MissionCondition)
+##### Условия миссии (MissionConditions)
 Каждая миссия должна чем-то оканчиваться. Как минимум должен быть один позитивый и один негативный конец.
 
 ##### Настройки по-умолчанию (MissionDefaults)
