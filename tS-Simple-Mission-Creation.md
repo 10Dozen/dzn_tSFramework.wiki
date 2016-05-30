@@ -151,7 +151,7 @@
         default = 0;
         texts[] = {"День","Ночь"};
     };
-В <tt>init.sqf</tt>:
+В самое начало <tt>init.sqf</tt> (до вызова dzn_gear):
 <br />    
 
     if ("par_daytime" call BIS_fnc_getParamValue == 0) then {
