@@ -36,21 +36,13 @@
 - Установите достаточое количество машин (или другой техники) если они могут понадобится игрокам для достижения зоны операции. Обязательно ставьте технику сразу БЕЗ экипажа.
 
 ### Установка dzn_dynai, dzn_brv, dzn_tSF
-Скачать: https://github.com/10Dozen/dzn_dynai, https://github.com/10Dozen/dzn_tSFramework, https://github.com/10Dozen/tS_AARViewer
-<br />Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое dzn_tSFramework, но НЕ заменяйте никакие файлы. Содержимое повторяющихся файлов следует дополнить!
-<br />Итого в файле <tt>init.sqf</tt> должно быть следующее:
-<br />    
+Скачать:
+- https://github.com/10Dozen/dzn_dynai, 
+- https://github.com/10Dozen/tS_AARViewer, 
+- https://github.com/10Dozen/dzn_tSFramework, 
 
-    enableSaving [false,false];
-
-    // [@IsEditModeOn?, @Delay] execVM "dzn_gear\dzn_gear_init.sqf";
-    // 0 @IsEditModeOn?: true or false - Edit mode activation,
-    // 1 @Delay: NUMBER - script call delay (where 0 - is mission start). If not passed - runs without delay (before mission start);
-    [false] execVM "dzn_gear\dzn_gear_init.sqf";
-    [] execVM "dzn_dynai\dzn_dynai_init.sqf";
-    // TS Framework
-    [] execVM "dzn_tSFramework\dzn_tSFramework_Init.sqf";
-    [] execVM "dzn_brv\dzn_brv_init.sqf;
+<br />Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое tS_AARViewer/Mission Script. В последнюю очередь файлы - dzn_tSFramework.
+<br />Файлы <tt>init.sqf</tt> и <tt>description.ext</tt> замените соответствующими файлами из dzn_tSFramework
 
 ### Настройка dzn_tSFramework
 В файле <tt>dzn_tSFramework_Init.sqf</tt> в директории \dzn_tSFramework\ находятся общие настройки tSFramework.
