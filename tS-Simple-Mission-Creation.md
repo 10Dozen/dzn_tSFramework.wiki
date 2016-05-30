@@ -32,7 +32,6 @@
 <br /><tt>Rifleman</tt>
 <br />Для роли лидера взвода:
 <br /><tt>Platoon Leader</tt> <tt>(Lieutenant/Лейтенант)</tt>
-
 <br /><br />_МСО РФ_:
 <br /><tt>1'1 Командир отделения</tt> или <tt>1'2 Командир отделения</tt> <tt>(Sergeant/Сержант)</tt>
 <br /><tt>Наводчик-оператор</tt>
