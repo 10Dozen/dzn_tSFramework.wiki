@@ -21,7 +21,7 @@
 
 - Редактируем каждого юнита в отряде (в порядке присоединения юнитов к группе) и назначаем Описание\Role Description роли и Звание\Rank: 
 <br />_Infantry NATO_:
-<br /><tt> 1'1 Squad Leader</tt> или <tt>1'2 Squad Leader</tt> <tt>(Sergeant/Сержант)</tt>
+<br /><tt>1'1 Squad Leader</tt> или <tt>1'2 Squad Leader</tt> <tt>(Sergeant/Сержант)</tt>
 <br /><tt>RED - FTL</tt> <tt>(Corporal/Капрал)</tt>
 <br /><tt>Automatic Rifleman</tt>
 <br /><tt>Grenadier</tt>
