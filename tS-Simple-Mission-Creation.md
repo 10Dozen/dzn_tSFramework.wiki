@@ -40,7 +40,7 @@
 - https://github.com/10Dozen/dzn_dynai, 
 - https://github.com/10Dozen/tS_AARViewer, 
 - https://github.com/10Dozen/dzn_tSFramework, 
-Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое tS_AARViewer/Mission Script. В последнюю очередь файлы - dzn_tSFramework.
+<br />Распакуйте архивы в отдельные папки, а затем содержимое архива dzn_dynai скопируйте в папку своей миссии. Затем скопируйте содержимое tS_AARViewer/Mission Script. В последнюю очередь файлы - dzn_tSFramework.
 <br />Файлы <tt>init.sqf</tt> и <tt>description.ext</tt> замените соответствующими файлами из dzn_tSFramework
 
 ### Настройка dzn_tSFramework
