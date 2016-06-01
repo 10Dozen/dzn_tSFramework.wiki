@@ -11,6 +11,10 @@
 	- [Внутриигровые настройки (tSNotesSettings)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B8%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-tsnotessettings)
 - [Дополнительные параметры миссии](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8)
 	- [Время суток](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D0%92%D1%80%D0%B5%D0%BC%D1%8F-%D1%81%D1%83%D1%82%D0%BE%D0%BA)
+- [Снаряжение юнитов и техники](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8)
+	- [Снаряжение юнитов и техники: IFAK](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8-ifak)
+	- [Снаряжение юнитов и техники: Командиры](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8%D1%80%D1%8B)
+	- [Снаряжение юнитов и техники: Общий шаблон](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8-%D0%9E%D0%B1%D1%89%D0%B8%D0%B9-%D1%88%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD)
 
 ### Игровые персонажи
 - Базовый юнит - <tt>NATO - Rifleman/Стрелок</tt>. Обязательно используйте стандартные юниты/фракции Arma 3!
@@ -181,6 +185,11 @@
 <br />Также не будет лишним выдать по 1-2 дымовые гранаты (разного цвета) всем командирам и лидерам команд.
 
 ##### Снаряжение юнитов и техники: Общий шаблон
+Если иного не предусмотрено условиями миссии, то все юинты должны иметь следующие предметы в наборе (карта, часы, компас, КВ-радио):
+<br />    
+
+    ["<ASSIGNED ITEMS >>  ","ItemMap","ItemCompass","ItemWatch","ItemRadio"]
+
 _FTL, Старший стрелок, Grenadier, Стрелок (ГП)_
 - Винтовка с подствольным гранатометом, прицел 4х (для FTL/Старший стрелок) или коллиматорный\открытый, (опц.) ЛЦУ
 - x8-10 магазинов (опц. 1 с трассерными)
