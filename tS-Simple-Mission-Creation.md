@@ -170,6 +170,28 @@
         setDate [2016,7,7, 21 + round(random 8), 00];
     };
 
+##### Дополнительные параметры миссии: Погода
+В <tt>description.ext</tt>:
+<br />    
+
+    class par_weather
+	{
+		title = "Погода";
+		values[] = {0,1,2,3,4,5};		
+		texts[] = {
+			"Случайно"
+			,"Ясно"
+			,"Облачно"
+			,"Пасмурно"
+			,"Дождь"
+			,"Гроза"
+		};
+		default = 0;
+	};
+В <tt>initServer.sqf</tt>:
+<br />    
+
+    ("par_weather" call BIS_fnc_getParamValue) spawn dzn_fnc_setWeather;
 
 ### Снаряжение юнитов и техники
 Используйте dzn_gear (входит в dzn_dynai) для выдачи снаряжения союзным и вражеским силам. См. [подробную инструкцию](https://github.com/10Dozen/dzn_gear#google-slides-howto). Наборы для ванильных юнитов доступны в wiki репозитории dzn_gear.
