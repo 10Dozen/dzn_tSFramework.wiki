@@ -1,6 +1,6 @@
 #### What is it?
 
-Script tools that allows to create standard scenario assets quick.
+Script tools that make creation of the standard scenario assets quick and easy.
 
 
 ***
