@@ -103,7 +103,10 @@
 
 
 ##### Настройки по-умолчанию (MissionDefaults)
-В файле <tt>Init.sqf</tt> находятся две команды:
+В файле <tt>Settings.sqf</tt> находятся настрйоки для фриз-тайма на старте миссии:
+<br />`tSF_MissionDefaults_DisableInputOnStart` - включить\выключить фриз-тайм.
+<br />`tSF_MissionDefaults_DisableInputTimer` - время фриз-тайма (в секундах).
+<br />В файле <tt>Init.sqf</tt> находятся две команды:
 <br />    
 
     enableSaving [false,false]; // Отключает возможность сохранения в миссии
