@@ -36,13 +36,13 @@ Creates squad of 9 men, set name and rank for each of them. Make group playable 
 Creates dzn_dynai_core object (if absent), create GameLogic (synchronized with dzn_dynai_core) and synchronized trigger.
 
 ##### DynAI: Add CQB Behavior
-Applies DynAI's CQB behavior to units. Select units and call this action to create synchrnozied GameLogic.
+Applies DynAI's CQB behavior to units. Select units and call this action to create synchronized GameLogic.
 
 ##### DynAI: Add Response Behavior
-Applies DynAI's Group Response behavior to units. Select units and call this action to create synchrnozied GameLogic.
+Applies DynAI's Group Response behavior to units. Select units and call this action to create synchronized GameLogic.
 
 ##### Gear: Add Kit Logic
-Applies dzn_gear kits to units. Select units and call this action to create synchrnozied dzn_gear GameLogic.
+Applies dzn_gear kits to units. Select units and call this action to create synchronized dzn_gear GameLogic.
 
 ##### tSF: Configure Scenario
 Configures mission settings with defaults (respawn = Custom Position, disable ai, etc.).
