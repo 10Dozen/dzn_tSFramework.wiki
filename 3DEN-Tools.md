@@ -28,6 +28,13 @@ Applies DynAI's Group Response behavior to units. Select units and call this act
 Applies dzn_gear kits to units. Select units and call this action to create synchrnozied dzn_gear GameLogic.
 
 ##### tSF: Configure Scenario
+Configures mission settings with defaults (respawn = Custom Position, disable ai, etc.).
 
-##### tSF: Configure Scenario
-##### tSF: Configure Scenario
+##### tSF: Add Zeus
+Creates Zeus Game Master module (#adminLogged, all addons).
+
+##### tSF: Add Base Trigger
+Creates baseTrg trigger for tSF's Mission Conditions module.
+
+##### tSF: Add CCP
+Creates tsf_CCP and linked trigger for tSF's CCP module
