@@ -6,7 +6,7 @@ Script tools that make creation of the standard scenario assets quick and easy.
 ***
 - [Getting Started](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#getting-started)
 - Tools:
-	- [Units: Add NATO/RuAF Squad](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#units-add-natoruaf-squad)
+	- [Units: Add Playable Squad](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#units-add-playable-squad)
 	- [DynAI: Add Zone](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#dynai-add-zone)
 	- [DynAI: Add CQB Behavior](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#dynai-add-cqb-behavior)
 	- [DynAI: Add Response Behavior](https://github.com/10Dozen/dzn_tSFramework/wiki/3DEN-Tools#dynai-add-response-behavior)
@@ -29,8 +29,8 @@ Script tools that make creation of the standard scenario assets quick and easy.
 6. After notification appeared - use `Ctrl + Space` keys to open 3DEN Tools menu
 
 #### Tools
-##### Units: Add NATO/RuAF Squad
-Creates squad of 9 men, set name and rank for each of them. Make group playable and sets Behavior to 'Safe'.
+##### Units: Add Playable Squad
+Creates squad of 7-9 men of chosen Side and Doctrine (NATO, UK, RU MSO, RU VV), set name and rank for each of them. Make group playable and sets Behavior to 'Safe'.
 
 ##### DynAI: Add Zone
 Creates dzn_dynai_core object (if absent), create GameLogic (synchronized with dzn_dynai_core) and synchronized trigger.
