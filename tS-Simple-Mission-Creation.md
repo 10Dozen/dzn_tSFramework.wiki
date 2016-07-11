@@ -1,7 +1,6 @@
 #### Содержание
 - [Установка dzn_dynai, dzn_brv, dzn_tSF](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-dzn_dynai-dzn_brv-dzn_tsf)
 - [Игровые персонажи](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
-
 - [Настройка dzn_tSFramework](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-dzn_tsframework)
 	- [Брифинг (Briefing)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%91%D1%80%D0%B8%D1%84%D0%B8%D0%BD%D0%B3-briefing)
 	- [Пункт оказания медицинской помощи (CCP)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9F%D1%83%D0%BD%D0%BA%D1%82-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F-%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-ccp)
@@ -10,9 +9,11 @@
 	- [Настройки по-умолчанию (MissionDefaults)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-%D0%BF%D0%BE-%D1%83%D0%BC%D0%BE%D0%BB%D1%87%D0%B0%D0%BD%D0%B8%D1%8E-missiondefaults)
 	- [Заметки tS (tSNotes)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B8-ts-tsnotes)
 	- [Внутриигровые настройки (tSNotesSettings)](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%92%D0%BD%D1%83%D1%82%D1%80%D0%B8%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8-tsnotessettings)
+
 - [Дополнительные параметры миссии](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8)
 	- [Время суток](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D0%92%D1%80%D0%B5%D0%BC%D1%8F-%D1%81%D1%83%D1%82%D0%BE%D0%BA)
 	- [Погода](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BF%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8-%D0%9F%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0)
+
 - [Снаряжение юнитов и техники](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8)
 	- [Снаряжение юнитов и техники: IFAK](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8-ifak)
 	- [Снаряжение юнитов и техники: Командиры](https://github.com/10Dozen/dzn_tSFramework/wiki/tS-Simple-Mission-Creation#%D0%A1%D0%BD%D0%B0%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D1%8E%D0%BD%D0%B8%D1%82%D0%BE%D0%B2-%D0%B8-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B8%D1%80%D1%8B)
@@ -28,9 +29,11 @@
 <br />Файлы <tt>init.sqf</tt> и <tt>description.ext</tt> замените соответствующими файлами из dzn_tSFramework
 
 ### Игровые персонажи
+- Используйте tSF 3DEN Tool для расстановки игровых персонажей - функции Add Playable Squad.
+<br />Иначе:
 - Базовый юнит - <tt>NATO - Rifleman/Стрелок</tt>. Обязательно используйте стандартные юниты/фракции Arma 3!
 
-- В одной группе (пехота): <tt>1 + 4 + 4 человека (9)</tt> по доктрине NATO, <tt>1 + 3 + 3 + 2 члена экипажа (9) + 1 БТР/БМП</tt> по доктрине РФ. 
+- В одной группе (пехота): <tt>1 + 4 + 4 человека (9)</tt> по доктрине NATO, <tt>1 + 3 + 3 + 2 члена экипажа (9) + 1 БТР/БМП</tt> по доктрине РФ.  См. [доктрины](http://forum.tacticalshift.ru/topic/169-igrovye-otdeleniia-soglasno-doktrinam/)
 
 - В настройках группы укажите позывной группы, если это необходимо (на слотинге эти значения не применятся, однако после старта игры отрядам присвоится указанный позывной). Установите <tt>Behavior / Поведение = Safe / Безопасно</tt>, отметьте чекбокс <tt>Playable / Играет</tt>
 
@@ -97,7 +100,7 @@
 <br /><tt>tSF_MissionCondition_DefaultCheckTimer</tt> - (число), величина интервала между проверками условий завершения, в секундах. Рекомендуется значение в пределах 15...60 секунд.
 <br /><tt>MissionCondition1</tt> - описание одной из концовок миссии в формате <tt>[ "WIN", "!alive target", 30 ]</tt>, где <tt>"WIN"</tt> - название концовки, <tt>"!alive target"</tt> - условие наступуления концовки (код должен возвращать true/false), <tt>30</tt> - интервал в секундах между проверками условия (если не указан, то используется интервал по умолчанию). Чтобы добавить новые концовки, добавьте переменную <tt>MissionCondition%1</tt>, где <tt>%1</tt> - номер концовки, от 1 до 20.
 <br />Откройте файл <tt>tSF_Mission_Endings_Helper.html</tt> в любом браузере и добавьте необходимые концовки (название концовки, короткое и полное описание для экрана дебрифинга). Нажмите 'Get file', чтобы получить файл <tt>Endings.hpp</tt>. Поместите файл в папку \dzn_tSFramework\Modules\MissionConditions\ (замените существующий).
-<br /><br />_Примеры условий:_
+<br /><br />_[Примеры условий](https://github.com/10Dozen/dzn_tSFramework/wiki/tSF:-Mission-Conditions):_
 - Объект уничтожен и игроки отступили: <tt>["WIN_TGT_DESTOYED", "!alive TGT  && {call fnc_CheckPlayersReturned}", 45]</tt>
 - Объект уничтожен, но игроки погибли: <tt>["WIN_WIPED_OUT", "!alive TGT  && {{alive _x} count (call BIS_fnc_listPlayers) < 1}", 15]</tt>
 - Все игроки погибли: <tt>["WIPED_OUT", "{alive _x} count (call BIS_fnc_listPlayers) < 1", 60]</tt>. Имейте ввиду, что если используется условие типа "Объект уничтожен, но игроки погибли", то проверка "Все игроки погибли" должна учитывать состояние и самого объекта (т.е. не просто - игроки погибли, но - игроки погибли, объект не уничтожен), например: <tt>["FAIL_WIPED_OUT", "alive TGT && { {alive _x} count (call BIS_fnc_listPlayers) < 1 }", 60]</tt>
