@@ -1,6 +1,6 @@
 Assigned Items: Map, Compass, Watch, Radio (default)
 
-	["<ASSIGNED ITEMS >>  ","ItemMap","ItemCompass","ItemWatch","ItemRadio"]
+	["<ASSIGNED ITEMS >>  ","ItemMap","ItemCompass","ItemWatch","ItemRadio"],
 
 Uniform Items: IFAK, Cable ties, Ear plugs, Map Flashlight
 
