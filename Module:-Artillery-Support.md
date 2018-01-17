@@ -7,6 +7,7 @@
 <br/>- `tSF_ArtillerySupport_AuthorizedUsers` - список ролей для которых доступен вызов артиллерии. Проверяется по частичному совпадению - например, указав "Командир отделения", вызов станет доступен игрокам на ролях "1`1 Командир отделения" и "1`2 Командир отделения"
 <br/> - `tSF_ArtillerySupport_FiremissionPreparationTimeout` - задержка между получением запроса и началом стрельбы.
 <br/> - `tSF_ArtillerySupport_BatteryReloadTime` - время на перезарядку батареи после израсходования миссий.
+<br/> - `tSF_ArtillerySupport_AdjustFireExpirationTimeout` - время в течение которого ожидается запрос на корректировку огня, по истечении - фаермиссия отменяется.
 <br/> - `tSF_ArtillerySupport_FiremissionsProperties` - настройки доступности и количества миссий в формате: `[ @Отображаемое название, @Количество миссий, @Список соответствующих магазинов (из CfgMagazines)]`. 
 <br/> - `tSF_ArtillerySupport_CrewClassname` и `tSF_ArtillerySupport_CrewKitname` - класс и кит юнитов которые будут созданы в качестве стрелков батареи.			
 
